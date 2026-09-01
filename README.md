@@ -1,5 +1,5 @@
 ## Hi there 👋
-I am computer science students, interested in system programming, networking, observability.
+I am computer science students, interested in system programming, networking and hardware.
 
 I am proficient in C, Rust and Python.
 
