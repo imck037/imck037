@@ -1,6 +1,7 @@
 ## Hi there 👋
 I am computer science student and a upstream linux kernel contributor.
-- Here is my contribution in linux kernel [(lore link)(https://lore.kernel.org/all/?q=chandradhar)].
+- Here is my contribution in linux kernel [lore link](https://lore.kernel.org/all/?q=chandradhar).
+
 I have interest in system programming, networking and hardware.
 
 I am proficient in C, Rust and Python.
